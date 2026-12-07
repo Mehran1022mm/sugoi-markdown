@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sugoi">
+  <defs>
+    <linearGradient id="mark" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff7d4a"/>
+      <stop offset="0.52" stop-color="#f04d15"/>
+      <stop offset="1" stop-color="#c33607"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="32" y1="0" x2="32" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="15" fill="url(#mark)"/>
+  <rect width="64" height="64" rx="15" fill="url(#sheen)"/>
+
+  <path
+    d="M21 45.5 41.5 15.5"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="44" cy="44.5" r="6.2" fill="#ffffff"/>
+</svg>
